@@ -752,7 +752,7 @@
         { "name":"Heart Rate", "status":"good" },
         { "name":"USB", "status":"good" },
         { "name":"WLAN", "status":"good" },
-        { "name":"GPS", "status":"bad" },
+        { "name":"GPS", "status":"good" },
         { "name":"NFC", "status":"bad", "comment": "C2(+) only" }
       ]
     },
