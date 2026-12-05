@@ -547,7 +547,7 @@
         { "name":"Microphone", "status":"good" },
         { "name":"Speaker", "status":"good" },
         { "name":"Heart Rate", "status":"good" },
-        { "name":"Compass", "status":"bad" },
+        { "name":"Compass", "status":"good" },
         { "name":"USB", "status":"good" },
         { "name":"WLAN", "status":"good" },
         { "name":"GPS", "status":"bad" },
