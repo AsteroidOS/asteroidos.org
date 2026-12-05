@@ -1,0 +1,104 @@
+{{!-- Install Full Pixel: GKI A/B watches that flash four partitions and have no temporary install --}}
+        <h2>2. Install and boot AsteroidOS</h2>
+      <div class="callout callout-danger">
+        <h4>Warning</h4>
+        There is no temporary install for this watch. AsteroidOS is written straight to the userdata partition, which erases Wear OS and everything on it. Make a <a href="https://asteroidos.org/wiki/backup/">backup of your previous OS</a> before you start.
+      </div>
+      <div class="callout callout-warning">
+        <h4>Do not change the active slot</h4>
+        This watch has two boot slots, and the installation flashes whichever one is currently active. Do not run <code>fastboot set_active</code>. AsteroidOS uses the stock vendor partition belonging to the slot Wear OS last booted from, so flashing the other slot leaves it without a working <code>/vendor</code> and the watch comes up with no interface.
+      </div>
+        <div name="LinAdb" style="display: block">
+          <h3>2.1 Installation using Linux</h3>
+          While your watch is in fastboot bootloader mode, flash the three boot artifacts:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash init_boot ~/Downloads{{#if bare_boot_names}}/init_boot.img{{else}}/asteroid-{{deviceNames.[0]}}-init_boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash vendor_kernel_boot ~/Downloads{{#if bare_boot_names}}/vendor_kernel_boot.img{{else}}/asteroid-{{deviceNames.[0]}}-vendor_kernel_boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash boot ~/Downloads{{#if bare_boot_names}}/boot.img{{else}}/asteroid-{{deviceNames.[0]}}-boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          Then the system image. This one takes several minutes:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash userdata ~/Downloads/asteroid-image-{{deviceNames.[0]}}.rootfs.ext4</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          Then reboot into your new system:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot reboot</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+        </div>
+
+        <div name="WinAdb" style="display: none">
+          <h3>2.1 Installation using Windows</h3>
+          While your watch is in fastboot bootloader mode, flash the three boot artifacts:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash init_boot %systemdrive%%homepath%\Downloads{{#if bare_boot_names}}\init_boot.img{{else}}\asteroid-{{deviceNames.[0]}}-init_boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash vendor_kernel_boot %systemdrive%%homepath%\Downloads{{#if bare_boot_names}}\vendor_kernel_boot.img{{else}}\asteroid-{{deviceNames.[0]}}-vendor_kernel_boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash boot %systemdrive%%homepath%\Downloads{{#if bare_boot_names}}\boot.img{{else}}\asteroid-{{deviceNames.[0]}}-boot.img{{/if}}</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          Then the system image. This one takes several minutes:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot flash userdata %systemdrive%%homepath%\Downloads\asteroid-image-{{deviceNames.[0]}}.rootfs.ext4</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+          Then reboot into your new system:
+          <div class="install-code-wrapper">
+            <div class="install-code-pre-wrapper">
+              <pre class="install-code-pre"><code class="bash">fastboot reboot</code></pre>
+            </div>
+            <div class="clipboard-button-wrapper">
+              <input type="button" class="btn btn-primary clipboard-button" value="&#10697;"></input>
+            </div>
+          </div>
+        </div>
+        <br>
