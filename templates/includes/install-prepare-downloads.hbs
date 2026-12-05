@@ -6,12 +6,27 @@
         {{#if ../simg}}
         <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-image-{{.}}.rootfs.simg" role="button">asteroid-image-{{.}}.rootfs.simg</a>
         {{/if}}
+        {{#if ../bare_boot_names}}
+        <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/boot.img" role="button">boot.img</a>
+        {{else}}
         <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-{{.}}-boot.img" role="button">boot.img</a>
+        {{/if}}
         {{#if ../vendor_boot}}
         <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-{{.}}-vendor_boot.img" role="button">vendor_boot.img</a>
         {{/if}}
+        {{#if ../vendor_kernel_boot}}
+        {{#if ../bare_boot_names}}
+        <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/vendor_kernel_boot.img" role="button">vendor_kernel_boot.img</a>
+        {{else}}
+        <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-{{.}}-vendor_kernel_boot.img" role="button">vendor_kernel_boot.img</a>
+        {{/if}}
+        {{/if}}
         {{#if ../init_boot}}
+        {{#if ../bare_boot_names}}
+        <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/init_boot.img" role="button">init_boot.img</a>
+        {{else}}
         <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-{{.}}-init_boot.img" role="button">init_boot.img</a>
+        {{/if}}
         {{/if}}
         {{#if ../dtbo}}
         <a class="btn btn-primary download-link" style="margin-top: 10px;" href="https://release.asteroidos.org/nightlies/{{.}}/asteroid-{{.}}-dtbo.img" role="button">dtbo.img</a>

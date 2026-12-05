@@ -1,10 +1,15 @@
 <div class="install-prerequisits-box">
   <h3>Choose version</h3>
   <div class="radio-install">
+    {{#if nightlyonly}}
+    <input type="radio" name="ReleaseSelector" id="BaseSelectReleaseNightly" value="Nightly" checked="checked">
+    <label for="BaseSelectReleaseNightly">Nightly</label>
+    {{else}}
     <input type="radio" name="ReleaseSelector" id="BaseSelectRelease21" value="2.1" checked="checked">
     <label for="BaseSelectRelease21">2.1</label>
     <input type="radio" name="ReleaseSelector" id="BaseSelectReleaseNightly" value="Nightly">
     <label for="BaseSelectReleaseNightly">Nightly</label>
+    {{/if}}
   </div>
   <br>
 </div>
