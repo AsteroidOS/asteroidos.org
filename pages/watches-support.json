@@ -30,6 +30,44 @@
       ]
     },
     {
+      "name":"aurora",
+      "wiki": "https://wiki.asteroidos.org/index.php/Aurora",
+      "models": [
+        "Google Pixel Watch 2"
+      ],
+      "modelnumbers": [
+        { "num":"G4TSL", "name":"Google Pixel Watch 2 (Bluetooth/Wi-Fi)", "codename":"aurora" },
+        { "num":"GC3G8", "name":"Google Pixel Watch 2 (LTE)", "codename":"aurora" },
+        { "num":"GD2WG", "name":"Google Pixel Watch 2 (LTE, US)", "codename":"aurora" }
+      ],
+      "status":"supported",
+      "maintainers": [ "FlorentRevest" ],
+      "contributors": [ "FlorentRevest", "dodoradio", "MagneFire", "eLtMosen" ],
+      "stars":4.95,
+      "soc":"sw5100",
+      "kernelversion":"5.15",
+      "androidversion":"tiramisu",
+      "features": [
+        { "name":"Display", "status":"good" },
+        { "name":"Touch", "status":"good" },
+        { "name":"Bluetooth", "status":"good" },
+        { "name":"Haptics", "status":"good" },
+        { "name":"Tilt-to-Wake", "status":"good" },
+        { "name":"Light Sensor", "status":"good" },
+        { "name":"Always-on-Display", "status":"good" },
+        { "name":"Microphone", "status":"good" },
+        { "name":"Speaker", "status":"good" },
+        { "name":"Compass", "status":"good" },
+        { "name":"Heart Rate", "status":"good" },
+        { "name":"USB", "status":"partial" },
+        { "name":"WLAN", "status":"good" },
+        { "name":"GPS", "status":"partial" },
+        { "name":"NFC", "status":"partial" },
+        { "name":"Cellular", "status":"bad" },
+        { "name":"Crown", "status":"bad" }
+      ]
+    },
+    {
       "name":"bass",
       "wiki": "https://wiki.asteroidos.org/index.php/Bass",
       "models": [
