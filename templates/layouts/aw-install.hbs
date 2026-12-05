@@ -56,7 +56,7 @@
 
       {{#if installParts}}
         {{#each installParts as | partialName |}}
-          {{> (partialName) assets=../assets deviceNames=../deviceNames simg=../simg}}
+          {{> (partialName) assets=../assets deviceNames=../deviceNames simg=../simg bare_boot_names=../bare_boot_names}}
         {{/each}}
       {{else}}
         {{> install-prepare-adb }}
