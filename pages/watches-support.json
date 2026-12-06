@@ -578,7 +578,7 @@
         { "name":"Tilt-to-Wake", "status":"good" },
         { "name":"Light Sensor", "status":"unknown" },
         { "name":"Always-on-Display", "status":"good" },
-        { "name":"Microphone", "status":"unknown" },
+        { "name":"Microphone", "status":"good" },
         { "name":"Heart Rate", "status":"good" },
         { "name":"USB", "status":"good" },
         { "name":"WLAN", "status":"good" },
