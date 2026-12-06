@@ -64,7 +64,7 @@
         { "name":"GPS", "status":"partial" },
         { "name":"NFC", "status":"partial" },
         { "name":"Cellular", "status":"bad" },
-        { "name":"Crown", "status":"bad" }
+        { "name":"Crown", "status":"good" }
       ]
     },
     {
