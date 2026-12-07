@@ -471,7 +471,7 @@
       "status":"supported",
       "maintainers": [ "eLtMosen" ],
       "contributors": [ "kido", "MagneFire" ],
-      "stars":2,
+      "stars":3,
       "soc":"mediatek",
       "kernelversion":"4.4",
       "androidversion":"oreo",
