@@ -920,7 +920,7 @@
       "status":"experimental",
       "maintainers": [ "MagneFire" ],
       "contributors": [ "kido", "MagneFire" ],
-      "stars":1,
+      "stars":2,
       "soc":"bcm",
       "kernelversion":"3.10",
       "androidversion":"marshmallow",
