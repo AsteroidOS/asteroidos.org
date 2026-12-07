@@ -482,12 +482,13 @@
         { "name":"Haptics", "status":"good" },
         { "name":"Tilt-to-Wake", "status":"unknown" },
         { "name":"Always-on-Display", "status":"good" },
-        { "name":"Microphone", "status":"bad" },
-        { "name":"Speaker", "status":"bad" },
+        { "name":"Microphone", "status":"good" },
+        { "name":"Speaker", "status":"good" },
         { "name":"Compass", "status":"good" },
+        { "name":"Heart Rate", "status":"good" },
         { "name":"USB", "status":"good" },
         { "name":"WLAN", "status":"good" },
-        { "name":"GPS", "status":"bad" }
+        { "name":"GPS", "status":"good" }
       ]
     },
     {
