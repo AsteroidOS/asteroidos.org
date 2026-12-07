@@ -679,13 +679,13 @@
         { "name":"Light Sensor", "status":"good" },
         { "name":"Always-on-Display", "status":"good" },
         { "name":"Dual-Display", "status":"partial" },
-        { "name":"Microphone", "status":"bad" },
-        { "name":"Speaker", "status":"bad" },
+        { "name":"Microphone", "status":"good" },
+        { "name":"Speaker", "status":"good" },
         { "name":"Compass", "status":"good" },
         { "name":"Heart Rate", "status":"good" },
         { "name":"USB", "status":"partial", "comment": "ADB support only" },
         { "name":"WLAN", "status":"good" },
-        { "name":"GPS", "status":"partial" },
+        { "name":"GPS", "status":"good" },
         { "name":"NFC", "status":"bad" },
         { "name":"Cellular", "status":"bad", "comment": "rover only (eSIM)" }
       ]
