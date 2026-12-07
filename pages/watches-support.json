@@ -773,7 +773,7 @@
       "status":"supported",
       "maintainers": [ "MagneFire" ],
       "contributors": [ "MagneFire" ],
-      "stars":4,
+      "stars":3,
       "soc":"msm8226",
       "kernelversion":"3.10",
       "androidversion":"marshmallow",
