@@ -951,7 +951,7 @@
       "status":"supported",
       "maintainers": [ "dodoradio" ],
       "contributors": [ "dodoradio" ],
-      "stars":2,
+      "stars":3,
       "soc":"msm8909w",
       "kernelversion":"4.9",
       "androidversion":"pie",
